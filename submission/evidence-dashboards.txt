@@ -1,0 +1,11 @@
+Source: Grafana API GET /api/search?query=Day%2023
+
+Dashboards/folders found: 4
+
+- AICB Day 23
+- AI Service Overview (Day 23)
+- Cost & Tokens (Day 23)
+- SLO Burn Rate (Day 23)
+
+Final verify.py result included:
+[PASS] 02: 3 Day-23 dashboards loaded (found=4)

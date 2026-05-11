@@ -1,0 +1,33 @@
+Source: PowerShell equivalent of scripts/trigger-alert.sh
+
+Action:
+- stopped day23-app
+- polled Alertmanager API at http://localhost:9093/api/v2/alerts
+- restarted day23-app
+- polled Alertmanager API until active alerts returned to 0
+
+Observed output:
+
+day23-app stopped
+no alert yet after 5 seconds
+no alert yet after 10 seconds
+no alert yet after 15 seconds
+no alert yet after 20 seconds
+no alert yet after 25 seconds
+no alert yet after 30 seconds
+no alert yet after 35 seconds
+no alert yet after 40 seconds
+no alert yet after 45 seconds
+no alert yet after 50 seconds
+no alert yet after 55 seconds
+no alert yet after 60 seconds
+no alert yet after 65 seconds
+no alert yet after 70 seconds
+alert fired after 75 seconds; active=1
+day23-app started
+still active after restore 5 seconds; active=1
+still active after restore 10 seconds; active=1
+still active after restore 15 seconds; active=1
+still active after restore 20 seconds; active=1
+still active after restore 25 seconds; active=1
+alert resolved after 30 seconds

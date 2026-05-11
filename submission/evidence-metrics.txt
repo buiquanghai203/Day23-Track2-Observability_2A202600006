@@ -1,0 +1,23 @@
+Source: GET http://localhost:8000/metrics
+
+Required metric families observed:
+- inference_requests_total
+- inference_latency_seconds_bucket
+- inference_active_gauge
+- inference_tokens_total
+- inference_quality_score
+- gpu_utilization_percent
+
+Sample values from final run:
+
+inference_requests_total{model="llama3-mock",status="ok"} 51.0
+inference_latency_seconds_bucket{le="0.1",model="llama3-mock"} 3.0
+inference_latency_seconds_bucket{le="0.25",model="llama3-mock"} 27.0
+inference_latency_seconds_bucket{le="0.5",model="llama3-mock"} 50.0
+inference_latency_seconds_count{model="llama3-mock"} 51.0
+inference_latency_seconds_sum{model="llama3-mock"} 13.854761786999916
+inference_active_gauge 0.0
+inference_tokens_total{direction="input",model="llama3-mock"} 204.0
+inference_tokens_total{direction="output",model="llama3-mock"} 1902.0
+inference_quality_score{model="llama3-mock"} 0.82
+gpu_utilization_percent 79.26376238989641

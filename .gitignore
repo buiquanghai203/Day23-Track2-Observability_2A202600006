@@ -11,6 +11,7 @@ benchmarks/*.csv
 benchmarks/*.json
 submission/screenshots/*.png
 submission/screenshots/*.jpg
+02-prometheus-grafana/alertmanager/slack-webhook-url
 
 # Local OS junk
 .DS_Store

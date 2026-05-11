@@ -1,0 +1,23 @@
+Source: Jaeger API GET /api/traces?service=inference-api&limit=10
+
+Retained trace ID:
+7a7d1bcdbbf5de45ff34d55934ade775
+
+Service:
+inference-api
+
+Span tree:
+- predict
+  - embed-text
+  - vector-search
+  - generate-tokens
+
+Attributes observed:
+- gen_ai.request.model = llama3-mock
+- text.length = 26
+- k = 5
+- gen_ai.usage.input_tokens = 5
+- gen_ai.usage.output_tokens = 11
+- gen_ai.response.finish_reason = stop
+- deployment.environment = lab
+- service.namespace = aicb
